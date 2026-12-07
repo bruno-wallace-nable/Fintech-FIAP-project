@@ -1,0 +1,107 @@
+/* Identidade Visual & Tipografia Global */
+:root {
+  --color-teal-dark: #0B4D54;
+  --color-teal-mid: #218D8B;
+  --color-teal-light: #4FB3A9;
+  --color-mint-soft: #8CD3C1;
+  --color-emerald-btn: #009E73;
+  --color-emerald-hover: #008561;
+  --color-danger-coral: #EB5757;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+/* Padronização dos Cards */
+.fintech-card {
+  background-color: #FFFFFF;
+  border-radius: 6px;
+  border: 1px solid rgba(226, 232, 240, 0.8);
+  box-shadow: 0 2px 10px rgba(15, 76, 82, 0.04);
+}
+
+.card-title {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: #1E292B;
+  text-transform: uppercase;
+}
+
+/* Botões Padrão */
+.btn-primary {
+  background-color: var(--color-emerald-btn);
+  color: #FFFFFF;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.btn-primary:hover {
+  background-color: var(--color-emerald-hover);
+}
+
+.btn-primary:active {
+  transform: scale(0.99);
+}
+
+.btn-badge {
+  background-color: #DDF5EC;
+  color: #008F68;
+}
+
+.btn-badge:hover {
+  background-color: #C8EDE0;
+}
+
+/* Gráfico Donut (Gastos por Categoria) em CSS puro */
+.donut-chart {
+  position: relative;
+  width: 175px;
+  height: 175px;
+  border-radius: 50%;
+  background: conic-gradient(
+    var(--color-teal-dark) 0% 35%,
+    var(--color-teal-mid) 35% 65%,
+    var(--color-teal-light) 65% 85%,
+    var(--color-mint-soft) 85% 100%
+  );
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.donut-hole {
+  width: 98px;
+  height: 98px;
+  background-color: #FFFFFF;
+  border-radius: 50%;
+}
+
+/* Barra de Orçamento Mensal */
+.progress-gradient {
+  background: linear-gradient(90deg, #0B4D54 0%, #218D8B 55%, #4FB3A9 100%);
+}
+
+.progress-tooltip {
+  position: absolute;
+  transform: translateX(-50%);
+  background-color: #1E292B;
+  color: #FFFFFF;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 2px 7px;
+  border-radius: 3px;
+  white-space: nowrap;
+}
+
+.progress-tooltip::after {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  margin-left: -4px;
+  border-width: 4px;
+  border-style: solid;
+  border-color: #1E292B transparent transparent transparent;
+}
